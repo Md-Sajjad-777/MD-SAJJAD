@@ -1,0 +1,6 @@
+{
+  "name": "BistroFlow Restaurant Manager",
+  "description": "A comprehensive local-first restaurant management system with POS, menu control, and real-time order tracking using SQL and Express.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}

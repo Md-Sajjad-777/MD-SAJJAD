@@ -1,0 +1,66 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap');
+
+html, body {
+    height: 100%;
+}
+
+/* Sidebar & Navigation */
+.nav-item {
+    @apply flex items-center px-4 py-3 rounded-lg font-bold text-sm transition-all duration-200 border border-transparent mb-1;
+}
+
+.nav-inactive {
+    @apply text-slate-400 hover:bg-slate-800 hover:text-slate-100;
+}
+
+.nav-inactive i {
+    @apply text-slate-500 group-hover:text-slate-300;
+}
+
+/* Unique Active States (Now all unified to White for a clean look) */
+.active-dashboard, .active-pos, .active-orders, .active-menu { 
+    @apply bg-white text-indigo-600 shadow-xl shadow-white/5 border-white !important; 
+}
+
+.active-dashboard i, .active-pos i, .active-orders i, .active-menu i {
+    @apply text-indigo-600 !important;
+}
+
+.card {
+    @apply bg-white rounded-2xl border border-slate-200/60 shadow-sm overflow-hidden hover:shadow-md transition-shadow;
+}
+
+/* Header & Sidebar Polish */
+aside {
+    @apply shadow-2xl;
+}
+
+header {
+    @apply shadow-sm backdrop-blur-md bg-white/90;
+}
+
+/* Custom Scrollbar for better UI */
+::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+}
+::-webkit-scrollbar-thumb {
+    @apply bg-slate-200 rounded-full hover:bg-slate-300 transition-colors;
+}
+::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+.scrollbar-none::-webkit-scrollbar {
+    display: none;
+}
+
+/* Animations */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(8px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+section:not(.hidden) {
+    animation: fadeIn 0.3s ease-out forwards;
+}
